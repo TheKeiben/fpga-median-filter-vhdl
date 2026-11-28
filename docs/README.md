@@ -10,13 +10,13 @@ A hardware implementation of a **median-of-medians filter** that removes salt-an
 
 <table>
   <tr>
-    <td rowspan="2" align="center"><b>Original</b><br><img src="images/original.png" width="320" alt="Original image"></td>
-    <td align="center"><b>3% noise</b><br><img src="images/noisy_3p.png" width="160" alt="Image with 3% noise"></td>
-    <td align="center"><b>After filter</b><br><img src="images/filtered_3p.png" width="160" alt="Filtered image, 3% noise"></td>
+    <td rowspan="2" align="center"><b>Original</b><br><img src="images/original.png" width="600" alt="Original image"></td>
+    <td align="center"><b>3% noise</b><br><img src="images/noisy_3p.png" width="300" alt="Image with 3% noise"></td>
+    <td align="center"><b>After filter</b><br><img src="images/filtered_3p.png" width="300" alt="Filtered image, 3% noise"></td>
   </tr>
   <tr>
-    <td align="center"><b>5% noise</b><br><img src="images/noisy_5p.png" width="160" alt="Image with 5% noise"></td>
-    <td align="center"><b>After filter</b><br><img src="images/filtered_5p.png" width="160" alt="Filtered image, 5% noise"></td>
+    <td align="center"><b>5% noise</b><br><img src="images/noisy_5p.png" width="300" alt="Image with 5% noise"></td>
+    <td align="center"><b>After filter</b><br><img src="images/filtered_5p.png" width="300" alt="Filtered image, 5% noise"></td>
   </tr>
 </table>
 
