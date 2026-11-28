@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 700" width="920" height="700" font-family="Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <rect width="920" height="700" fill="#ffffff"/>
+
+  <!-- Control side -->
+  <circle cx="130" cy="70" r="34" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="130" y="76" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">Start</text>
+  <line x1="130" y1="104" x2="130" y2="255" stroke="#374151" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="40" y="260" width="180" height="120" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="130" y="312" text-anchor="middle" font-size="17" font-weight="bold" fill="#111827">Control Unit</text>
+  <text x="130" y="336" text-anchor="middle" font-size="14" fill="#111827">(FSM)</text>
+
+  <line x1="130" y1="380" x2="130" y2="531" stroke="#374151" stroke-width="2" marker-end="url(#a)"/>
+  <circle cx="130" cy="565" r="34" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="130" y="571" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">Done</text>
+
+  <!-- CU <-> OU -->
+  <line x1="220" y1="320" x2="318" y2="320" stroke="#374151" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+  <text x="269" y="304" text-anchor="middle" font-size="13" fill="#111827">enables</text>
+  <text x="269" y="342" text-anchor="middle" font-size="13" fill="#111827">flags</text>
+
+  <!-- Operating Unit -->
+  <rect x="320" y="20" width="580" height="660" rx="14" fill="#f9fafb" stroke="#6b7280" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="610" y="48" text-anchor="middle" font-size="16" font-weight="bold" fill="#111827">Operating Unit (datapath, 3 parallel RGB pipelines)</text>
+
+  <!-- Address and enable logic -->
+  <rect x="345" y="270" width="150" height="100" rx="10" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+  <text x="420" y="312" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">Address and</text>
+  <text x="420" y="332" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">enable logic</text>
+
+  <!-- Datapath -->
+  <rect x="640" y="75" width="230" height="70" rx="10" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+  <text x="755" y="104" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">ROM</text>
+  <text x="755" y="125" text-anchor="middle" font-size="13" fill="#111827">input image (MIF)</text>
+
+  <rect x="640" y="190" width="230" height="60" rx="10" fill="#e5e7eb" stroke="#4b5563" stroke-width="2"/>
+  <text x="755" y="216" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">Padding</text>
+  <text x="755" y="236" text-anchor="middle" font-size="13" fill="#111827">1280 to 1290 bits</text>
+
+  <rect x="640" y="295" width="230" height="70" rx="10" fill="#e5e7eb" stroke="#4b5563" stroke-width="2"/>
+  <text x="755" y="324" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">3-row buffer</text>
+  <text x="755" y="345" text-anchor="middle" font-size="13" fill="#111827">3 consecutive padded rows</text>
+
+  <rect x="640" y="410" width="230" height="100" rx="10" fill="#ffedd5" stroke="#c2410c" stroke-width="2"/>
+  <text x="755" y="438" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">3x3 window on a whole row</text>
+  <text x="755" y="460" text-anchor="middle" font-size="13" fill="#111827">256 median-of-medians filters</text>
+  <text x="755" y="480" text-anchor="middle" font-size="13" fill="#111827">working simultaneously</text>
+  <text x="755" y="498" text-anchor="middle" font-size="13" fill="#111827">every clock</text>
+
+  <rect x="640" y="555" width="230" height="70" rx="10" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+  <text x="755" y="584" text-anchor="middle" font-size="15" font-weight="bold" fill="#111827">RAM</text>
+  <text x="755" y="605" text-anchor="middle" font-size="13" fill="#111827">filtered image</text>
+
+  <!-- Datapath arrows -->
+  <line x1="755" y1="145" x2="755" y2="188" stroke="#374151" stroke-width="2" marker-end="url(#a)"/>
+  <text x="765" y="172" font-size="12" fill="#111827">row: 1280 bits</text>
+  <line x1="755" y1="250" x2="755" y2="293" stroke="#374151" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="755" y1="365" x2="755" y2="408" stroke="#374151" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="755" y1="510" x2="755" y2="553" stroke="#374151" stroke-width="2" marker-end="url(#a)"/>
+  <text x="765" y="537" font-size="12" fill="#111827">row: 1280 bits</text>
+
+  <!-- Symmetric address + enable arrows -->
+  <path d="M495,295 H565 V110 H638" fill="none" stroke="#6d28d9" stroke-width="2" marker-end="url(#a)"/>
+  <path d="M495,345 H565 V590 H638" fill="none" stroke="#6d28d9" stroke-width="2" marker-end="url(#a)"/>
+  <text x="573" y="205" font-size="12" fill="#111827">address</text>
+  <text x="573" y="221" font-size="12" fill="#111827">+ enable</text>
+  <text x="573" y="435" font-size="12" fill="#111827">address</text>
+  <text x="573" y="451" font-size="12" fill="#111827">+ enable</text>
+</svg>
