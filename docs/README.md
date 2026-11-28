@@ -10,13 +10,13 @@ A hardware implementation of a **median-of-medians filter** that removes salt-an
 
 <table>
   <tr>
-    <td rowspan="2" align="center"><b>Original</b><br><img src="docs/images/original.png" width="320" alt="Original image"></td>
-    <td align="center"><b>3% noise</b><br><img src="docs/images/noisy_3p.png" width="160" alt="Image with 3% noise"></td>
-    <td align="center"><b>After filter</b><br><img src="docs/images/filtered_3p.png" width="160" alt="Filtered image, 3% noise"></td>
+    <td rowspan="2" align="center"><b>Original</b><br><img src="images/original.png" width="320" alt="Original image"></td>
+    <td align="center"><b>3% noise</b><br><img src="images/noisy_3p.png" width="160" alt="Image with 3% noise"></td>
+    <td align="center"><b>After filter</b><br><img src="images/filtered_3p.png" width="160" alt="Filtered image, 3% noise"></td>
   </tr>
   <tr>
-    <td align="center"><b>5% noise</b><br><img src="docs/images/noisy_5p.png" width="160" alt="Image with 5% noise"></td>
-    <td align="center"><b>After filter</b><br><img src="docs/images/filtered_5p.png" width="160" alt="Filtered image, 5% noise"></td>
+    <td align="center"><b>5% noise</b><br><img src="images/noisy_5p.png" width="160" alt="Image with 5% noise"></td>
+    <td align="center"><b>After filter</b><br><img src="images/filtered_5p.png" width="160" alt="Filtered image, 5% noise"></td>
   </tr>
 </table>
 
@@ -70,7 +70,7 @@ The median-of-medians approach was chosen because logic area was the limiting re
 
 The design is split into a **Control Unit (CU)**, an FSM that sequences the process, and an **Operating Unit (OU)**, the datapath that moves and filters the image. The three color channels (R, G, B) are processed by **three parallel pipelines**.
 
-![Architecture block diagram](docs/images/architecture.svg)
+![Architecture block diagram](images/architecture.svg)
 
 - **ROM:** holds the noisy image, loaded from a MIF file. One row per address (256 pixels × 5 bits = 1280 bits).
 - **Padding:** adds one border pixel on each side of every row (1280 → 1290 bits) so the filter can process edge pixels.
@@ -118,11 +118,11 @@ Synthesized with Quartus Prime 20.1.1 (Lite Edition) for `EP4CE115F29C7`. The co
 
 **Quartus Flow Summary**
 
-![Quartus Flow Summary](docs/images/flow_summary.png)
+![Quartus Flow Summary](images/flow_summary.png)
 
 **Simulation: time from start until the done flag**
 
-![Testbench waveform from start to done](docs/images/waveform.png)
+![Testbench waveform from start to done](images/waveform.png)
 
 ## Repository structure
 
