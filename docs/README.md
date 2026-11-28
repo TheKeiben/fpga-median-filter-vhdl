@@ -109,8 +109,8 @@ Synthesized with Quartus Prime 20.1.1 (Lite Edition) for `EP4CE115F29C7`. The co
 
 | Resource | Used | Available | Utilization |
 |---|---|---|---|
-| Logic elements | 110,530 | 114,480 | 97% |
-| Registers | 15,622 | – | – |
+| Logic elements | 110,533 | 114,480 | 97% |
+| Registers | 15,624 | – | – |
 | Memory bits | 1,966,080 | 3,981,312 | 49% |
 | Embedded multipliers (9-bit) | 0 | 532 | 0% |
 | PLLs | 0 | 4 | 0% |
